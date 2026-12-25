@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="32" viewBox="0 0 140 32" role="img" aria-label="FPGA · Vivado">
+  <title>FPGA · Vivado</title>
+  <rect width="140" height="32" rx="7" fill="#233849"/>
+  <g transform="translate(7 5) scale(.92)" fill="none" stroke="#93D6FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h5V6h5v10h5V6h5M3 20h18"/></g>
+  <text x="36" y="21" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" fill="#ffffff">FPGA · Vivado</text>
+</svg>

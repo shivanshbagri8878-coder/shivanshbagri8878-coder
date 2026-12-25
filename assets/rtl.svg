@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="32" viewBox="0 0 120 32" role="img" aria-label="Verilog RTL">
+  <title>Verilog RTL</title>
+  <rect width="120" height="32" rx="7" fill="#123E37"/>
+  <g transform="translate(7 5) scale(.92)" fill="none" stroke="#80EDB6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></g>
+  <text x="36" y="21" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" fill="#ffffff">Verilog RTL</text>
+</svg>
